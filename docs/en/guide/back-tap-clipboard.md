@@ -41,7 +41,7 @@ The PasteQ keyboard works in fields that support third-party keyboards and is us
 
 ## You Trigger Each Capture
 
-Quick Capture reads and saves the current text or link when you run the shortcut or trigger Back Tap. Copying alone does not start continuous background capture, and this workflow does not save all clipboard history from other apps on iOS.
+Quick Capture reads and saves the current text or link when you run the shortcut or trigger Back Tap. Copying alone does not start continuous background capture, and this workflow does not save all clipboard history from other apps on iOS. For the difference between the current clipboard and a history, see [iPhone clipboard history](./iphone-clipboard-history).
 
 On an iPad running iPadOS 16 or later, copy an item and run the same shortcut directly. The Back Tap setup step applies only to compatible iPhones.
 

@@ -61,6 +61,7 @@ export default defineConfig({
               text: '使用指南',
               items: [
                 { text: '快速上手', link: '/guide/getting-started' },
+                { text: 'iPhone 剪贴板历史', link: '/guide/iphone-clipboard-history' },
                 { text: '轻点背面收集', link: '/guide/back-tap-clipboard' },
                 { text: 'iPhone 快捷键盘', link: '/guide/iphone-keyboard' },
                 { text: '常见问题', link: '/guide/faq' },
@@ -118,6 +119,7 @@ export default defineConfig({
               text: 'User Guide',
               items: [
                 { text: 'Getting Started', link: '/en/guide/getting-started' },
+                { text: 'iPhone Clipboard History', link: '/en/guide/iphone-clipboard-history' },
                 { text: 'Back Tap Capture', link: '/en/guide/back-tap-clipboard' },
                 { text: 'iPhone Keyboard', link: '/en/guide/iphone-keyboard' },
                 { text: 'FAQ', link: '/en/guide/faq' },

@@ -124,7 +124,7 @@ Apple's Universal Clipboard helps you transfer something you just copied to anot
 
 ### Does iPhone record everything I copy in the background?
 
-No. On iPhone, each text item or link is captured when you run the shortcut or trigger Back Tap. Copying alone does not start continuous background recording. Keep automatic pinning enabled (the default) to reuse captured items from Pinned in the PasteQ keyboard. [See setup and requirements](/en/guide/back-tap-clipboard).
+No. On iPhone, each text item or link is captured when you run the shortcut or trigger Back Tap. Copying alone does not start continuous background recording. Keep automatic pinning enabled (the default) to reuse captured items from Pinned in the PasteQ keyboard. [See setup and requirements](/en/guide/back-tap-clipboard). If you are looking for a clipboard history, see [what iPhone keeps and how to save an item](/en/guide/iphone-clipboard-history).
 
 ### Is my data local or in iCloud?
 

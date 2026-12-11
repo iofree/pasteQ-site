@@ -35,7 +35,7 @@ See [Getting Started](./getting-started) for shortcuts and Pin groups.
 
 ## Does iPhone automatically save everything I copy in other apps?
 
-No. The Mac app records clipboard history while it is running. On iOS, you can capture the current text or link with a shortcut or Back Tap, view synced records and manually add, edit and organize content. You trigger each Quick Capture; copying alone does not start continuous background capture.
+No. The Mac app records clipboard history while it is running. On iOS, you can capture the current text or link with a shortcut or Back Tap, view synced records and manually add, edit and organize content. You trigger each Quick Capture; copying alone does not start continuous background capture. For what iOS keeps and how to save an item before it is replaced, see [iPhone clipboard history](./iphone-clipboard-history).
 
 ## How do I capture with Back Tap and insert from the keyboard?
 
