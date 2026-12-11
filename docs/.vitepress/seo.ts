@@ -2,6 +2,11 @@ import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { HeadConfig, PageData } from 'vitepress'
 
+interface FaqEntry {
+  question: string
+  answer: string
+}
+
 const origin = 'https://pasteq.iofree.xyz'
 const route = (file: string) => '/' + file.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
 
@@ -45,6 +50,20 @@ export function pageHead(page: PageData, srcDir: string): HeadConfig[] {
     )
   }
 
+  // Pages can expose visible Q&A as FAQPage structured data through frontmatter.
+  const faq = page.frontmatter?.faq as FaqEntry[] | undefined
+  const faqPage = Array.isArray(faq) && faq.length > 0 ? {
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  } : undefined
+
   const data = source === 'index.md' ? {
     '@context': 'https://schema.org',
     '@graph': [
@@ -72,13 +91,19 @@ export function pageHead(page: PageData, srcDir: string): HeadConfig[] {
     ],
   } : {
     '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: english ? 'Home' : '首页', item: `${origin}/${english ? 'en/' : ''}` },
-      { '@type': 'ListItem', position: 2, name: page.title, item: url },
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: english ? 'Home' : '首页', item: `${origin}/${english ? 'en/' : ''}` },
+          { '@type': 'ListItem', position: 2, name: page.title, item: url },
+        ],
+      },
+      ...(faqPage ? [faqPage] : []),
     ],
   }
 
   head.push(['script', { type: 'application/ld+json' }, JSON.stringify(data).replace(/</g, '\\u003c')])
+
   return head
 }

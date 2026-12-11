@@ -1,21 +1,38 @@
 ---
 title: Does Raycast Clipboard History Sync to iPhone?
-description: Raycast keeps clipboard history on your Mac. Its iOS app syncs AI chats, Notes, Snippets and Quicklinks with Pro, not clipboard history. See how to get copied text onto iPhone.
+description: Raycast keeps clipboard history on your Mac. Its iOS app syncs AI chats, Notes, Snippets and Quicklinks with Pro, not clipboard history. See retention, privacy and how to get copied text onto iPhone.
+faq:
+  - question: Does Raycast sync clipboard history to iPhone?
+    answer: Raycast does not list clipboard history as available on iOS. Its iOS sync covers AI chats, Notes, Snippets and Quicklinks, and requires Pro.
+  - question: How long does Raycast keep clipboard history?
+    answer: The free plan keeps it for up to 3 months. Pro adds longer retention and unlimited clipboard history; longer retention is not enabled automatically.
+  - question: Can I open Raycast's clipboard history on iPhone?
+    answer: No official option is described in Raycast's clipboard, iOS or pricing pages.
+  - question: Can PasteQ import my Raycast clipboard history?
+    answer: No. PasteQ records new copies on Mac while it runs and can sync those records; it does not import Raycast history, extensions or settings.
+  - question: Does PasteQ record everything I copy on iPhone?
+    answer: No. On iOS, capture happens when you run the PasteQ shortcut or trigger Back Tap. Copying alone does not start continuous background recording.
 ---
 
 # Does Raycast Clipboard History Sync to iPhone?
 
-No. According to Raycast's official documentation, checked on **2026-12-11**, Clipboard History is a Mac feature: copied content is stored locally and encrypted on your computer. The Raycast iOS app gives you access to AI chats, Notes, Snippets and Quicklinks, with sync requiring Raycast Pro, but Raycast does not list clipboard history among the content available on iPhone.
+> **Short answer:** No. Raycast stores clipboard history on your Mac. The Raycast iOS app can access AI chats, Notes, Snippets and Quicklinks with Raycast Pro, but Raycast does not list clipboard history as available on iPhone. For the item you just copied, use Apple's Universal Clipboard; for saved text, use Snippets; for a searchable record of copies, use a clipboard manager such as PasteQ.
 
-So opening Raycast on your phone will not show the entries you copied on your Mac. Apple's Universal Clipboard can move the item you just copied, but it carries one temporary clipboard item, not a history.
+Raycast's official documentation, checked on **2026-12-11**, describes Clipboard History as a Mac feature stored locally and encrypted on your computer. Opening Raycast on your phone will not show the entries you copied on your Mac.
 
-## What Raycast Clipboard History does
+## How long does Raycast keep clipboard history?
 
 Raycast's Mac Clipboard History stores text, images, colors and links. You can search the list, pin entries, filter by content type and paste an item back. The free plan keeps history for up to 3 months; Raycast Pro adds longer retention and unlimited clipboard history. Longer retention is not enabled automatically.
 
-Raycast's clipboard page also says copied content never leaves your computer and is encrypted on your local hard drive. Passwords and temporary data are skipped by default, and you can add apps under Disabled Applications. What the page does not describe is a way to open that history on iPhone.
+This history is a Mac feature. Raycast's clipboard page says copied content never leaves your computer and is encrypted on your local hard drive. It does not describe a way to open that history on iPhone.
 
-## Why "sync" can be confusing
+## Is Raycast clipboard history private?
+
+Raycast says copied content stays local and is encrypted on your hard drive. Passwords copied from password managers and other temporary data are skipped by default, and you can add apps under Disabled Applications so their clipboard changes are not recorded.
+
+Local storage is also the reason clipboard history does not follow you to iPhone. The content is not listed as part of Raycast's iOS sync.
+
+## Why doesn't Raycast clipboard history appear on iPhone?
 
 Raycast syncs several kinds of content, but they are not the same thing:
 
@@ -27,7 +44,7 @@ Raycast syncs several kinds of content, but they are not the same thing:
 | Quicklinks | Saved links | Yes, with Raycast Pro sync |
 | Notes and AI chats | Saved notes and conversations | Yes, with Raycast Pro sync |
 
-That is why "Raycast has an iPhone app" or "Raycast Pro includes Cloud Sync" does not mean every copy from your Mac is on your phone. Check the exact content type before relying on it.
+That is why "Raycast has an iPhone app" or "Raycast Pro includes Cloud Sync" does not mean every copy from your Mac is on your phone. Raycast Pro includes Cloud Sync, but the iOS page's list of synced content does not include clipboard history. Check the exact content type before relying on it.
 
 ## Three ways to get copied text onto iPhone
 
@@ -44,8 +61,8 @@ If the text is something you will paste again, such as a reply, address or link,
 PasteQ is a Mac clipboard manager with an iPhone and iPad app. It records copied content on Mac while the app is running. If you enable iCloud sync on both devices and open PasteQ on iPhone, those records can be viewed there.
 
 1. On Mac, copy the text you want to keep and find it in PasteQ's clipboard window. The default shortcut is `Option + C`.
-2. Enable PasteQ's iCloud sync on Mac and iPhone with the same Apple Account. Open PasteQ on iPhone and confirm that the record has arrived.
-3. To reuse short text while typing, add the PasteQ keyboard and pick pinned or grouped text. To capture something you copy on iPhone, set up the PasteQ shortcut or Back Tap and trigger it for each item.
+2. Enable [PasteQ's iCloud sync](/en/guide/multi-device-sync) on Mac and iPhone with the same Apple Account. Open PasteQ on iPhone and confirm that the record has arrived.
+3. To reuse short text while typing, add the [PasteQ keyboard](/en/guide/iphone-keyboard) and pick pinned or grouped text. To capture something you copy on iPhone, set up the [PasteQ shortcut or Back Tap](/en/guide/back-tap-clipboard) and trigger it for each item.
 
 <picture class="product-overview">
   <source media="(max-width: 639px)" srcset="/images/screenshots/mac-iphone-overview-mobile-en.webp" width="990" height="2151">
@@ -66,7 +83,7 @@ The question is not which app is better overall. It is whether you need copied c
 
 **Does Raycast sync clipboard history to iPhone?** Raycast does not list clipboard history as available on iOS. Its iOS sync covers AI chats, Notes, Snippets and Quicklinks, and requires Pro.
 
-**Is Raycast Clipboard History free?** Yes. The free plan includes Clipboard History with up to 3 months of retention; Pro adds unlimited history and longer retention.
+**How long does Raycast keep clipboard history?** The free plan keeps it for up to 3 months. Pro adds longer retention and unlimited clipboard history; longer retention is not enabled automatically.
 
 **Can I open Raycast's clipboard history on iPhone?** No official option is described in Raycast's clipboard, iOS or pricing pages.
 
@@ -81,6 +98,8 @@ The question is not which app is better overall. It is whether you need copied c
 - [Raycast — iOS app and sync requirements](https://www.raycast.com/ios)
 - [Raycast — Pricing and clipboard history limits](https://www.raycast.com/pricing)
 - [Apple Support — Use Universal Clipboard](https://support.apple.com/en-us/102430)
+
+Related reading: [iPhone clipboard history](/en/guide/iphone-clipboard-history) · [PasteQ vs Raycast](/en/compare/raycast) · [Multi-device sync](/en/guide/multi-device-sync)
 
 PasteQ records clipboard history on Mac while it is running and syncs records only when you enable iCloud sync. Most features are free; some advanced features are paid.
 
