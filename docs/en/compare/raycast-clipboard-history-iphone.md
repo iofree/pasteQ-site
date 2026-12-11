@@ -1,6 +1,6 @@
 ---
 title: Does Raycast Clipboard History Sync to iPhone?
-description: Raycast keeps clipboard history on your Mac. Its iOS app syncs AI chats, Notes, Snippets and Quicklinks with Pro, not clipboard history. See retention, privacy and how to get copied text onto iPhone.
+description: Raycast clipboard history stays on your Mac, not iPhone. Its iOS app syncs AI chats, Notes, Snippets and Quicklinks with Pro. See retention and iPhone options.
 faq:
   - question: Does Raycast sync clipboard history to iPhone?
     answer: Raycast does not list clipboard history as available on iOS. Its iOS sync covers AI chats, Notes, Snippets and Quicklinks, and requires Pro.

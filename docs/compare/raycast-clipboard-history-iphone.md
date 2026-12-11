@@ -1,6 +1,6 @@
 ---
 title: Raycast 剪贴板历史能同步到 iPhone 吗？
-description: Raycast 的剪贴板历史保存在 Mac 本地；iOS App 可访问 AI 对话、Notes、Snippets 与 Quicklinks（同步需 Pro），但不包括剪贴板历史。了解保留时间、隐私和把复制内容带到 iPhone 的做法。
+description: Raycast 剪贴板历史只保存在 Mac；iOS 同步 AI 对话、Notes、Snippets 等（需 Pro），不含剪贴板历史。了解保留时间与替代做法。
 faq:
   - question: Raycast 会把剪贴板历史同步到 iPhone 吗？
     answer: 官方没有把剪贴板历史列为 iOS 可用内容。iOS 同步的是 AI 对话、Notes、Snippets 与 Quicklinks，并需要 Pro。
