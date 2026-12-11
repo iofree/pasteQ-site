@@ -39,6 +39,7 @@ export default defineConfig({
           { text: '指南', link: '/guide/getting-started' },
           { text: '工具对比', items: [
             { text: 'PasteQ 与 Raycast', link: '/compare/raycast' },
+            { text: 'Raycast 剪贴板与 iPhone', link: '/compare/raycast-clipboard-history-iphone' },
             { text: 'PasteQ 与 Tinycast', link: '/compare/tinycast' },
             { text: 'Raycast、Tinycast 怎么选', link: '/compare/raycast-vs-tinycast' },
           ] },
@@ -50,6 +51,7 @@ export default defineConfig({
               text: '工具对比',
               items: [
                 { text: 'PasteQ 与 Raycast', link: '/compare/raycast' },
+                { text: 'Raycast 剪贴板能同步 iPhone 吗', link: '/compare/raycast-clipboard-history-iphone' },
                 { text: 'PasteQ 与 Tinycast', link: '/compare/tinycast' },
                 { text: 'Raycast、Tinycast 怎么选', link: '/compare/raycast-vs-tinycast' },
                 { text: '开始使用 PasteQ', link: '/guide/getting-started' },
@@ -97,6 +99,7 @@ export default defineConfig({
           { text: 'Guide', link: '/en/guide/getting-started' },
           { text: 'Compare', items: [
             { text: 'PasteQ vs Raycast', link: '/en/compare/raycast' },
+            { text: 'Raycast Clipboard on iPhone', link: '/en/compare/raycast-clipboard-history-iphone' },
             { text: 'PasteQ vs Tinycast', link: '/en/compare/tinycast' },
             { text: 'Raycast vs Tinycast', link: '/en/compare/raycast-vs-tinycast' },
           ] },
@@ -108,6 +111,7 @@ export default defineConfig({
               text: 'Compare Tools',
               items: [
                 { text: 'PasteQ vs Raycast', link: '/en/compare/raycast' },
+                { text: 'Raycast Clipboard on iPhone', link: '/en/compare/raycast-clipboard-history-iphone' },
                 { text: 'PasteQ vs Tinycast', link: '/en/compare/tinycast' },
                 { text: 'Raycast vs Tinycast', link: '/en/compare/raycast-vs-tinycast' },
                 { text: 'Get Started with PasteQ', link: '/en/guide/getting-started' },

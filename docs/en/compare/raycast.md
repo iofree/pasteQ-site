@@ -21,7 +21,7 @@ Checked on **2026-11-24** against the official sources below. Features and plan 
 | Use content across devices | The iOS page lists sync for AI chats, Notes, Snippets and Quicklinks, requiring Pro | Optional record sync through your personal iCloud account, including source information captured on Mac |
 | Feature scope | An extension store, developer API and AI tools for varied workflows | Focused clipboard and text reuse tools, with a Mac app launcher you enable when needed |
 
-Syncing Snippets is different from syncing clipboard history. Before choosing, check whether the content you want on your phone is saved text, notes or historical copies, and verify that exact path.
+Syncing Snippets is different from syncing clipboard history. Before choosing, check whether the content you want on your phone is saved text, notes or historical copies, and verify that exact path. See [Does Raycast Clipboard History Sync to iPhone?](/en/compare/raycast-clipboard-history-iphone) for the details.
 
 ## Try Taking a Saved Reply from Mac to iPhone
 
